@@ -1,15 +1,15 @@
 import numpy as np
 
-students = np.array([
-    [70, 80, 90],
-    [60, 75, 85],
-    [90, 95, 100]
+sales = np.array([
+    [1000, 1500, 2000, 2500],
+    [1200, 1800, 2200, 2800],
+    [900, 1400, 1900, 2400]
 ])
 
 print("Array")
-print(students)
+print(sales)
 
-print("Dimensions: ", students.ndim)
-print("Shape: ", students.shape)
-print("total elements: ", students.size)
-print("data type: ", students.dtype)
+print("Dimensions: ", sales.ndim)
+print("Shape: ", sales.shape)
+print("total elements: ", sales.size)
+print("data type: ", sales.dtype)
