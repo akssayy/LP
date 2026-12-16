@@ -1,9 +1,12 @@
 import numpy as np
 
-arr = np.array(['a', 1, 2, 3, 4], dtype= 'i')
+marks = np.array([65, 75, 80, 90, 55])
 
-print(arr)
-print(arr.dtype)
-#print('numbers of dimesnsions: ',arr.ndim)
+print(marks)
 
+updated_marks = marks + 10
 
+print(updated_marks)
+print(updated_marks.dtype)
+
+print(updated_marks[2])
