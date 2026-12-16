@@ -1,12 +1,15 @@
 import numpy as np
 
-marks = np.array([65, 75, 80, 90, 55])
+students = np.array([
+    [70, 80, 90],
+    [60, 75, 85],
+    [90, 95, 100]
+])
 
-print(marks)
+print("Array")
+print(students)
 
-updated_marks = marks + 10
-
-print(updated_marks)
-print(updated_marks.dtype)
-
-print(updated_marks[2])
+print("Dimensions: ", students.ndim)
+print("Shape: ", students.shape)
+print("total elements: ", students.size)
+print("data type: ", students.dtype)
