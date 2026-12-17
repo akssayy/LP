@@ -1,15 +1,21 @@
 import numpy as np
 
-sales = np.array([
-    [1000, 1500, 2000, 2500],
-    [1200, 1800, 2200, 2800],
-    [900, 1400, 1900, 2400]
-])
+patient = np.zeros(5)
 
-print("Array")
-print(sales)
+print(patient)
 
-print("Dimensions: ", sales.ndim)
-print("Shape: ", sales.shape)
-print("total elements: ", sales.size)
-print("data type: ", sales.dtype)
+patient = np.ones((3, 3))
+
+print(patient)
+
+numbers = np.arange(10, 50, 2)
+
+print(numbers)
+
+number = np.linspace(0, 100, 6) 
+
+print(number)
+
+data = np.full((2, 4), 25)
+print(data)
+
